@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
-  <meta name="description" content="Rhodium Germany prüft Datenpakete vor der Weitergabe. Im Praxistest ermitteln Sie den wirtschaftlichen Nutzen in Ihrer eigenen Umgebung.">
+  <meta name="description" content="Rhodium Germany prüft Datenpakete auf freigegebenen Wegen in Ihrer Umgebung. Im Praxistest bewerten Sie Durchlauf, Prüfbelege und Wiederherstellung.">
   <title>Rhodium Germany | Datenprüfung vor der Weitergabe</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -12,6 +12,7 @@
   <header class="shell masthead">
     <a class="brand" href="#start">RHODIUM <span>GERMANY</span></a>
     <nav aria-label="Hauptnavigation">
+      <a href="#pruefablauf">Prüfablauf</a>
       <a href="#nutzen">Kundennutzen</a>
       <a href="#praxis">Praxistest</a>
       <a href="#begleitung">Begleitung</a>
@@ -21,10 +22,30 @@
   <main id="start" class="shell">
     <section class="hero">
       <h1>Prüfen, bevor Daten <em>weiterlaufen</em></h1>
-      <p class="intro">Rhodium Germany unterstützt Banken, Rechenzentren und Unternehmen bei der Datenprüfung vor Migrationen und Übergaben. Ihre Teams erkennen Abweichungen frühzeitig und können den geprüften Stand nachvollziehen.</p>
+      <p class="intro">Die Rhodium Arbeiterbox unterstützt Banken, Rechenzentren und Unternehmen bei der Datenprüfung vor Migrationen und Übergaben. Ziel ist es, das Risiko unbemerkter Abweichungen auf ein Minimum zu reduzieren.</p>
       <div class="actions">
         <a class="primary" href="#praxis">Praxistest ansehen</a>
         <a class="secondary" href="#kontakt">Kontakt aufnehmen</a>
+      </div>
+    </section>
+    <section id="pruefablauf" class="section" aria-labelledby="process-title">
+      <div class="section-head">
+        <div><h2 id="process-title">Geschlossen von A nach B</h2></div>
+        <p>Ihr Team gibt den Übertragungsweg vor. Daten und Schlüssel bleiben unter Ihrer Kontrolle.</p>
+      </div>
+      <div class="grid">
+        <article>
+          <h3>Gezielt andocken</h3>
+          <p>Die Arbeiterbox prüft Pakete im Durchlauf zwischen freigegebener Quelle und freigegebenem Ziel. Die Nutzdaten laufen über den vorgesehenen Weg in Ihrer Umgebung.</p>
+        </article>
+        <article>
+          <h3>Prüfbeleg vor Ort abrufen</h3>
+          <p>Ein QR-Code kann auf den Prüfbeleg verweisen. Vor Ort gleicht Ihr Team die Datei per SHA-256 mit dem Referenzwert ab und prüft das RSA-PSS-Siegel. Bei einem optionalen RFC-3161-Zeitstempel wird der Beleg durch seinen Hashwert referenziert.</p>
+        </article>
+        <article>
+          <h3>Wiederherstellung vorbereiten</h3>
+          <p>Das Tresorkonzept sieht einen Betriebsstand bei Ihnen und zwei getrennte Rückfallstände vor. Im Pilot lässt sich die Wiederherstellung aus jeder Kopie einzeln erproben.</p>
+        </article>
       </div>
     </section>
     <section id="nutzen" class="section" aria-labelledby="benefits-title">
@@ -52,15 +73,15 @@
       <div class="comparison">
         <div>
           <h3>Auswertung</h3>
-          <p>Sie sehen anhand Ihres eigenen Ablaufs, wo sich Aufwand und Kosten verringern lassen.</p>
+          <p>Ihr Team vergleicht Prüf- und Staging-Speicher, Rechenlast, Schreiblast und Durchlaufzeit bei vergleichbarer Last. Strom, Kühlung, Verschleiß und Ausfallkosten fließen ein, soweit sie sich für Ihren Einsatz belastbar ermitteln lassen.</p>
         </div>
         <div>
           <h3>Planbarer Umfang</h3>
           <p>Wir klären vor dem Start, welchen Ablauf Sie testen möchten und welche Ergebnisse Sie für Ihre Entscheidung brauchen.</p>
         </div>
         <div>
-          <h3>Ihr wirtschaftlicher Vorteil</h3>
-          <p>Ein mögliches Lizenzangebot orientiert sich am gemeinsam bewerteten Nutzen für Ihr Haus. Der überwiegende Teil des nachgewiesenen wirtschaftlichen Vorteils bleibt bei Ihnen.</p>
+          <h3>Lizenz und Einführungskonditionen</h3>
+          <p>Unser Standard ist eine erfolgsabhängige Lizenz auf Basis des nachgewiesenen Nettonutzens für Ihr Haus. Nach dem Praxistest erhalten Sie ein individuelles Angebot. Für die Einführung sind befristete Konditionen möglich.</p>
         </div>
       </div>
     </section>
@@ -75,12 +96,12 @@
           <p>Wir gehen den Prüfablauf gemeinsam durch und klären, wer welche Aufgaben übernimmt.</p>
         </div>
         <div>
-          <h3>Übersichtliche Ablage</h3>
-          <p>Wir vereinbaren mit Ihnen eine Ordnerstruktur und halten fest, wer welche Unterlagen pflegt. Freigegebene Datenstände, offene Fälle und Prüfbelege haben einen festen Platz.</p>
+          <h3>Abweichungen und Ausfälle</h3>
+          <p>Vor dem Start vereinbaren wir mit Ihnen, wie Ihr Team betroffene Übergaben zurückhält, Störungen meldet und den Wiederanlauf prüft. Ihr Team entscheidet über die Freigabe.</p>
         </div>
         <div>
           <h3>Wiederherstellung gemeinsam üben</h3>
-          <p>Auf Wunsch üben wir die Wiederherstellung mit Ihrem Team und halten die vereinbarten Schritte fest.</p>
+          <p>Im vereinbarten Testumfang übt Ihr Team die Wiederherstellung. Dabei dokumentiert es Zuständigkeiten, Prüfschritte und die erreichte Wiederanlaufzeit.</p>
         </div>
         <div>
           <h3>Dokumentation für Betrieb und Revision</h3>
